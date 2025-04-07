@@ -6,13 +6,13 @@ Welcome to the **Kafka-Backup-Offline** Wiki! This tool is designed for managing
 
 ## 📚 Index
 
-1. [Cluster Deployment Options](#cluster-deployment-options)
-2. [Architecture Overview](#architecture-overview)
-3. [Virtual Machine Setup](#virtual-machine-setup)
-4. [Kafka-Backup-Offline Features](#kafka-backup-offline-features)
-5. [Cluster Procedures](#cluster-procedures)
-6. [Backup Routine](#backup-routine)
-7. [Usage Guide](#usage-guide)
+1. [Cluster Deployment Options](#1-cluster-deployment-options)
+2. [Architecture Overview](#2-architecture-overview)
+3. [Virtual Machine Setup](#3-virtual-machine-setup)
+4. [Kafka-Backup-Offline Features](#4-kafka-backup-offline-features)
+5. [Cluster Procedures](#5-cluster-procedures)
+6. [Backup Routine](#6-backup-routine)
+7. [Usage Guide](#7-usage-guide)
 
 ---
 
