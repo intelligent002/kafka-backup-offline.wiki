@@ -1,6 +1,6 @@
 # Virtual Machine Setup
 
-![resources map](../charts/resources.png)
+![resources map](https://raw.githubusercontent.com/intelligent002/kafka-backup-offline/refs/heads/main/charts/resources.png)
 
 ## Resource Planning
 
