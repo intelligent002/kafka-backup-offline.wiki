@@ -1,5 +1,3 @@
-# Architecture Overview
-
 ![topology](https://raw.githubusercontent.com/intelligent002/kafka-backup-offline/refs/heads/main/charts/topology.png)
 
 ## Benefits of Using This Utility
