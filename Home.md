@@ -1,8 +1,8 @@
-Kafka-Backup-Offline Utility Documentation
+# Kafka-Backup-Offline Utility Documentation
 
 Welcome to the Kafka-Backup-Offline Wiki! This tool is designed for managing Kafka clusters in development and testing environments through safe and controlled offline backups and restores.
 
-📚 Index
+### 📚 Index
 
 Cluster Deployment Options
 
