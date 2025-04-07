@@ -1,11 +1,31 @@
-## Startup Sequence
+Controlled procedures help ensure Kafka data integrity and smooth operation. This tool supports the following high-level routines:
 
-1. Start Controllers (first to last)
-2. Start Brokers (first to last)
+---
 
-## Shutdown Sequence
+## 💾 Backup the Cluster
 
-1. Stop Brokers (last to first)
-2. Stop Controllers (last to first)
+A safe full backup of the cluster includes the following workflow:
 
-These sequences protect data and prevent partition inconsistencies.
+1. **Rotation of Old Backups**
+   - Apply the retention policy (default: is 365 days for configs/certificates/credentials and 30 days for data)
+   - Delete oldest backups unless pinned
+
+2. **Live Component Backup** *(while Kafka is still running)*
+   - Configs, credentials, certificates
+
+3. **Stop Kafka Containers**
+   - Follows controlled shutdown order (starting from the end of the cluster, one by one)
+
+4. **Data Backup**
+   - Archive Kafka logs from each broker node
+   - Transfer to node-0 and consolidate as a zip-of-zips
+
+5. **Start Kafka Containers**
+   - Follows controlled startup order (starting from the first node in the cluster, one by one)
+
+You can trigger a backup via CLI or GUI:
+
+```
+bash
+./kafka-backup-offline.sh cluster_backup
+```
