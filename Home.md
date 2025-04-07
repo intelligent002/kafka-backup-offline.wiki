@@ -1,63 +1,75 @@
 # Kafka-Backup-Offline Utility Documentation
 
-Welcome to the Kafka-Backup-Offline Wiki! This tool is designed for managing Kafka clusters in development and testing environments through safe and controlled offline backups and restores.
+Welcome to the **Kafka-Backup-Offline** Wiki! This tool is designed for managing Kafka clusters in development and testing environments through safe and controlled offline backups and restores.
 
-### 📚 Index
+---
 
-Cluster Deployment Options
+## 📚 Index
 
-Architecture Overview
+1. [Cluster Deployment Options](#cluster-deployment-options)
+2. [Architecture Overview](#architecture-overview)
+3. [Virtual Machine Setup](#virtual-machine-setup)
+4. [Kafka-Backup-Offline Features](#kafka-backup-offline-features)
+5. [Cluster Procedures](#cluster-procedures)
+6. [Backup Routine](#backup-routine)
+7. [Usage Guide](#usage-guide)
 
-Virtual Machine Setup
+---
 
-Kafka-Backup-Offline Features
-
-Cluster Procedures
-
-Backup Routine
-
-Usage Guide
-
-1. Cluster Deployment Options
+## 1. Cluster Deployment Options
 
 A detailed comparison of different Kafka deployment strategies.
 
-Go to page →
+**[Go to page →](Cluster-Deployment-Options)**
 
-2. Architecture Overview
+---
+
+## 2. Architecture Overview
 
 Diagram and list of benefits for deploying Kafka in Docker on VMs with this tool.
 
-Go to page →
+**[Go to page →](Architecture-Overview)**
 
-3. Virtual Machine Setup
+---
+
+## 3. Virtual Machine Setup
 
 Hardware/resource recommendations, storage configuration, and VM roles with diagrams.
 
-Go to page →
+**[Go to page →](Virtual-Machine-Setup)**
 
-4. Kafka-Backup-Offline Features
+---
+
+## 4. Kafka-Backup-Offline Features
 
 Backup, restore, container lifecycle, certificate management.
 
-Go to page →
+**[Go to page →](Kafka-Backup-Offline-Features)**
 
-5. Cluster Procedures
+---
+
+## 5. Cluster Procedures
 
 Controlled startup and shutdown procedures to ensure Kafka data integrity.
 
-Go to page →
+**[Go to page →](Cluster-Procedures)**
 
-6. Backup Routine
+---
+
+## 6. Backup Routine
 
 Step-by-step routine used by the tool to perform full cluster backups.
 
-Go to page →
+**[Go to page →](Backup-Routine)**
 
-7. Usage Guide
+---
+
+## 7. Usage Guide
 
 How to run the utility, syntax examples, command reference (to be expanded).
 
-Go to page →
+**[Go to page →](Usage-Guide)**
 
-🛠️ You can contribute to this documentation by editing the corresponding wiki pages. Each section is modular and expandable.
+---
+
+> 🛠️ You can contribute to this documentation by editing the corresponding wiki pages. Each section is modular and expandable.
