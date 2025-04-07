@@ -4,7 +4,7 @@
 
 - CPU, RAM, Disk — plan generously
 - Avoid RAID-5; prefer SSD or RAID-10
-- Use fixed-size disk allocations like `eagerzeroedthick` (ESXi) or `Fixed Size` (Hyper-V)
+- Use fixed-size disk allocations like `eagerzeroedthick` (VMware) or `Fixed Size` (Hyper-V)
 
 ## Cluster Roles
 
