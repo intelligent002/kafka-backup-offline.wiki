@@ -1,5 +1,3 @@
-# Cluster Deployment Options
-
 Below is a comparative overview of Kafka deployment strategies across different environments.
 
 | **Aspect**                  | **Cloud-Managed Services**   | **Kubernetes**                  | **Docker in VMs**      | **Binary in VMs**     | **Binary on Bare Metal**           | **Docker Compose**                   |
