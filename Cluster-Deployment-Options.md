@@ -17,5 +17,5 @@ Below is a comparative overview of Kafka deployment strategies across different 
 | **Automation**              | ★★★★★<br>Excellent           | ★★★★★<br>Excellent              | ★★★<br>Moderate        | ★★<br>Poor            | ★★<br>Poor                         | ★★<br>Poor                           |
 | **Modern DevOps Practices** | ★★★★★<br>Excellent           | ★★★★★<br>Excellent              | ★★★<br>Moderate        | ★★<br>Poor            | ★<br>Very Poor                     | ★★<br>Poor                           |
 
-If a cloud-managed service is not a viable option; and you prefer to avoid Kubernetes; your next best choice is to use
-**virtual machines (VMs) and Docker inside them.**
+If a cloud-managed service is not a viable option; and you prefer to avoid Kubernetes;
+your next best choice is to use **virtual machines (VMs) and Docker inside them.**
